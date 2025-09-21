@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://agentzstore.com/sitemap.xml
+
+# Disallow common sensitive paths
+Disallow: /api/
+Disallow: /.env
+Disallow: /logs/
+Disallow: /admin/
+
+# Allow important pages
+Allow: /
+Allow: /favicon.ico
+Allow: /*.css
+Allow: /*.js
